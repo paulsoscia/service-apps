@@ -1,0 +1,12 @@
+{
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-21",
+      "path": "/Users/mixrecords/.sdkman/candidates/java/21.0.9-amzn",
+      "default": true
+    }
+  ],
+  "java.jdt.ls.java.home": "/Users/mixrecords/.sdkman/candidates/java/21.0.9-amzn",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.configuration.updateBuildConfiguration": "automatic"
+}
